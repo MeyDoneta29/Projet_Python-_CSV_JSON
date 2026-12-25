@@ -1,4 +1,4 @@
 {
-  "seuil_echecs": 5,
+  "seuil_echecs": 3,
   "statut_echec": "FAILED"
 }
